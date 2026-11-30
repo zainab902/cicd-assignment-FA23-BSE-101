@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CI/CD Assignment - Zainab Sultan</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 600px; margin: 60px auto; text-align: center; }
+    button, input { padding: 8px 14px; margin: 6px; font-size: 16px; }
+    #message, #output { margin-top: 14px; font-weight: bold; color: #1a5c2e; }
+  </style>
+</head>
+<body>
+  <h1 id="heading">Zainab Sultan</h1>
+  <p id="roll">Roll Number: FA23-BSE-101</p>
+  <p id="tagline">Cloud Computing - Lab Assignment 3</p>
+
+  <button id="msg-btn" onclick="showMessage()">Click Me</button>
+  <p id="message"></p>
+
+  <input type="text" id="text-input" placeholder="Type something here">
+  <button id="submit-btn" onclick="showText()">Submit</button>
+  <p id="output"></p>
+
+  <script>
+    function showMessage() {
+      document.getElementById('message').innerText = 'Hello from Zainab Sultan!';
+    }
+    function showText() {
+      var value = document.getElementById('text-input').value;
+      document.getElementById('output').innerText = 'You entered: ' + value;
+    }
+  </script>
+</body>
+</html>
